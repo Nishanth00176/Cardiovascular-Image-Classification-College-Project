@@ -1,0 +1,15 @@
+__pycache__/
+*.pyc
+.venv/
+.env
+data/
+artifacts/
+*.pt
+*.pth
+*.h5
+*.keras
+*.jpg
+*.jpeg
+*.png
+*.zip
+*.rar
